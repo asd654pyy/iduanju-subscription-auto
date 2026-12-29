@@ -4,6 +4,10 @@ on:
   schedule:
     # 每天 00:00 UTC（北京时间 08:00）自动合并
     - cron: "0 0 * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - subscription.json
   workflow_dispatch: {}
 
 permissions:
@@ -81,13 +85,13 @@ jobs:
 
       - name: 有变化时提交
         run: |
-          if git diff --quiet -- subscription.json; then
+          git add -A -- subscription.json
+          if git diff --cached --quiet -- subscription.json; then
             echo "subscription.json 无变化，跳过提交"
             exit 0
           fi
           COUNT=$(python -c "import json;print(len(json.load(open('subscription.json',encoding='utf-8'))['plugins']))")
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add subscription.json
           git commit -m "chore: 自动合并订阅清单（${COUNT} 个插件，$(TZ=Asia/Shanghai date +%F)）"
           git push
