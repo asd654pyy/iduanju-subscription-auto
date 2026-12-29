@@ -2,9 +2,10 @@
 
 把多条公开的 i短剧（iDuanJu）插件订阅定时抓取、按 `id` 去重、合并覆盖层，生成一份可直接给 App 使用的 `subscription.json`。**无需人工合并，GitHub Actions 每天自动更新。**
 
-- 订阅地址（部署到你自己的公开仓库后）：
-  `https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/subscription.json`
-- 更新频率：每天 08:00（北京时间），也可在 Actions 页手动触发（`workflow_dispatch`）
+- 订阅地址（本仓库）：
+  `https://raw.githubusercontent.com/asd654pyy/iduanju-subscription-auto/main/subscription.json`
+- 仓库主页：https://github.com/asd654pyy/iduanju-subscription-auto
+- 更新频率：每天 08:00（北京时间），也可在 Actions 页手动触发（`workflow_dispatch`），或推送任意提交自动触发
 
 ## 工作方式
 
