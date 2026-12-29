@@ -1,0 +1,6 @@
+cache/
+upstream/
+__pycache__/
+*.pyc
+merge-report.json
+.DS_Store

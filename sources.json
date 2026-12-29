@@ -1,0 +1,184 @@
+{
+  "name": "i短剧插件合集",
+  "settings": {
+    "failure_threshold": 6,
+    "timeout": 25,
+    "retries": 2,
+    "strip_version_query": false,
+    "exclude_token_urls": true,
+    "cache_dir": "cache"
+  },
+  "sources": [
+    {
+      "name": "alicesw-106",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/alicesw-106-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "alicesw-new",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/alicesw-new-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "alicesw",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/alicesw-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "all",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/all-subscription.json",
+      "priority": 5
+    },
+    {
+      "name": "asmr",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/asmr-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "baka",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/baka-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "chigua-hamo",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/chigua-hamo-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "chigua",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/chigua-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "chunshuge-104",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/chunshuge-104-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "chunshuge-105",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/chunshuge-105-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "chunshuge",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/chunshuge-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "cj",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/cj-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "freeok",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/freeok-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "hamo-get",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hamo-get-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "hamo-hawk-full",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hamo-hawk-full-subscription.json",
+      "priority": 26,
+      "enabled": false,
+      "note": "hamo-hawk-subscription 的超集(+83 个 1.0.0 旧条目)，默认关闭以贴近上游 29 条的收录范围；需要更全可改为 true"
+    },
+    {
+      "name": "hamo-hawk",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hamo-hawk-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "hentai-park",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hentai-park-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "hope160",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope160-subscription.json",
+      "priority": 28
+    },
+    {
+      "name": "hope160-v2",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope160-v2-subscription.json",
+      "priority": 28
+    },
+    {
+      "name": "ivdy",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/ivdy-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "madou",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/madou-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "manga",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/manga-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "ntr",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/ntr-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "official74",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74-subscription.json",
+      "priority": 24
+    },
+    {
+      "name": "one",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/one-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "pornhub18",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/pornhub18-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "subscription",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/subscription.json",
+      "priority": 10
+    },
+    {
+      "name": "tangxin",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/tangxin-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "tibiu",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/tibiu-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "upload",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/upload-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "upload2",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/upload2-subscription.json",
+      "priority": 20
+    },
+    {
+      "name": "zjuhe",
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/zjuhe-subscription.json",
+      "priority": 30
+    },
+    {
+      "name": "ericto888 社区站源目录",
+      "url": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/index.json",
+      "priority": 22
+    }
+  ],
+  "comments": {
+    "sources": "来自 9889680-pixel/iduanju-plugins 的公开订阅清单 + ericto888 社区站源目录，共 33 条，默认启用 32 条",
+    "update": "每轮按 version 高者优先、同版本按 priority 高者优先去重"
+  }
+}

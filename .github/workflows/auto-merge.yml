@@ -1,0 +1,93 @@
+name: 自动合并 i短剧订阅清单
+
+on:
+  schedule:
+    # 每天 00:00 UTC（北京时间 08:00）自动合并
+    - cron: "0 0 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-merge-subscription
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 准备缓存目录
+        run: mkdir -p cache
+
+      - name: 恢复上次成功的源快照
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: subscription-cache-${{ github.run_id }}
+          restore-keys: |
+            subscription-cache-
+
+      - name: 合并订阅
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/merge_subscriptions.py --report merge-report.json
+
+      - name: 校验输出
+        run: |
+          python - <<'PY'
+          import json, sys
+          from collections import Counter
+
+          data = json.load(open("subscription.json", encoding="utf-8"))
+          plugins = data.get("plugins")
+          assert isinstance(plugins, list) and len(plugins) > 500, "插件数量异常"
+          ids = [p.get("id", "").lower() for p in plugins]
+          assert len(ids) == len(set(ids)), "存在重复 id"
+          assert all(p.get("manifest", "").startswith(("http://", "https://")) for p in plugins), "存在非绝对 manifest"
+          dist = dict(Counter(p.get("type") for p in plugins))
+          print(f"校验通过：{len(plugins)} 个插件，类型分布 {dist}")
+          PY
+
+      - name: 写入任务摘要
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          p = pathlib.Path("merge-report.json")
+          if not p.exists():
+              print("本次运行未生成统计报告（合并步骤可能失败）")
+              raise SystemExit(0)
+          r = json.loads(p.read_text(encoding="utf-8"))
+          print("## 合并结果\n")
+          print(f"- 插件总数：**{r.get('plugins_total', 0)}**")
+          print(f"- 源状态：成功 {r.get('sources_ok', 0)} / 缓存回退 {r.get('sources_cache', 0)} / 失败 {r.get('sources_failed', 0)}")
+          print(f"- 类型分布：`{r.get('type_distribution', {})}`")
+          print(f"- 成人标记：`{r.get('adult_distribution', {})}`")
+          failed = [d for d in r.get("details", []) if d.get("status") == "failed"]
+          if failed:
+              print("\n### 失败源\n")
+              for d in failed:
+                  print(f"- {d.get('name')}：`{str(d.get('error', ''))[:160]}`")
+          PY
+
+      - name: 有变化时提交
+        run: |
+          if git diff --quiet -- subscription.json; then
+            echo "subscription.json 无变化，跳过提交"
+            exit 0
+          fi
+          COUNT=$(python -c "import json;print(len(json.load(open('subscription.json',encoding='utf-8'))['plugins']))")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add subscription.json
+          git commit -m "chore: 自动合并订阅清单（${COUNT} 个插件，$(TZ=Asia/Shanghai date +%F)）"
+          git push

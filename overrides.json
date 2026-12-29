@@ -1,0 +1,179 @@
+{
+  "override_sources": [
+    {
+      "name": "legend0xzx extra-index",
+      "url": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/extra-index.json",
+      "priority": 100
+    }
+  ],
+  "static_entries": [
+    {
+      "id": "com.eric.idj.footballlive",
+      "name": "足球直播",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.eric.idj.footballlive.idjplugin",
+      "type": "live",
+      "adult": false,
+      "version": "0.9.35",
+      "description": "足球直播插件：支持回放索引强制刷新，并在完赛后三小时内重新发现赛后直播线路。"
+    },
+    {
+      "id": "com.idj.hanime",
+      "name": "Hanime.tv",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.hanime.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hentaihaven",
+      "name": "HentaiHaven",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.hentaihaven.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.iwara",
+      "name": "Iwara",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.iwara.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.ixxx",
+      "name": "iXXX",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.ixxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.rouvideo",
+      "name": "肉视频",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.rouvideo.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.rule34video",
+      "name": "Rule34Video",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.rule34video.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.stripchat_asia",
+      "name": "Stripchat亚洲直播",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.stripchat_asia.idjplugin",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.thumbzilla",
+      "name": "Thumbzilla",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.thumbzilla.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.tubesafari",
+      "name": "TubeSafari",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.idj.tubesafari.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.zjuhe.video.xo",
+      "name": "XO中文大全",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/com.zjuhe.video.xo.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.3",
+      "description": ""
+    },
+    {
+      "id": "local.minis.idj.madoutangxin",
+      "name": "麻豆糖心Vlog",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/madou-tangxin.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.2.1",
+      "description": "首页为糖心Vlog合集，另有作者分类（全部作者带图显示、作品全部显示）、最新更新与41个品牌分类，支持全站搜索、详情与HLS直连播放。双域名自动回退，单域名被拦截时自动切换。"
+    },
+    {
+      "id": "com.idj.tangxin.official",
+      "name": "糖心Vlog·新分类",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/tangxin.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.15",
+      "description": "全功能免Token v1.0.15:分类只有7个(精选/作者/最新/原创/网黄/福利姬/国产),作者826位全量、作品严格对应。覆盖导入后插件名显示「糖心Vlog·新分类」即为新版;若仍显示旧分类,先删除旧插件再导入本文件。"
+    },
+    {
+      "id": "local.wangzhe.toolbox",
+      "name": "王哲工具箱",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/wangzhe-toolbox.idjplugin",
+      "type": "tool",
+      "adult": false,
+      "version": "1.0.0",
+      "description": "i短剧 1.0.37 工具库小工具合集：JSON 格式化、时间戳、Base64、URL 编解码、订阅链接生成、文本处理、天气查询"
+    },
+    {
+      "id": "local.minis.idj.whab",
+      "name": "网黄合集 · 48标签版",
+      "manifest": "https://raw.githubusercontent.com/legend0xzx/iduanju-subscription/main/whab.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.2.0",
+      "description": "首页、48 个标签分类、搜索与视频详情。标签分档取自网黄站，剔除敏感词档；列表按更新时间倒序，支持 HLS 直连播放。1.2.0 加载提速：首页 48 标签 16 路并发聚合、每页只返回 40 条（旧版一次返回 1500+ 条）、聚合与列表缓存 5 分钟翻页零请求、token 并发去重、失败不重复重试、搜索并行扫描凑够一页即停、播放探活复用已下载的播放列表片段。"
+    },
+    {
+      "id": "com.idj.ext.dddj",
+      "name": "多多短剧",
+      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.dddj.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.bundled.one",
+      "name": "ONE一个",
+      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.one.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.a11255.ouonnki",
+      "name": "OuonnkiTV 资源站",
+      "manifest": "https://raw.githubusercontent.com/A11255/tvbox-src/main/idj/ouonnki-tv.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.40",
+      "description": "OuonnkiTV 常规池：电影/剧集 TMDB 榜单 + 短剧源榜；聚合 MacCMS 采集源线路播放，支持关键词搜索。"
+    }
+  ],
+  "exclude_url_patterns": [
+    "token=",
+    "access_token=",
+    "api_key=",
+    "secret="
+  ]
+}
